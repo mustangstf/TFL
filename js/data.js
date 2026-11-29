@@ -6,16 +6,14 @@ window.SITE_DATA = {
   tagline: "Building a stronger track community — on the track and far beyond it.",
 
   // >>> REPLACE with your real donation link (GoFundMe, PayPal, school store, etc.)
-  donateUrl: "https://example.com/replace-with-your-donation-link",
+  donateUrl: "https://sdafoundation.app.neoncrm.com/forms/sda-track-field",
 
   // >>> REPLACE with your team's contact email
-  contactEmail: "leadership@example.com",
+  contactEmail: "sdatrackleadership@gmail.com",
 
   // Leave a URL as "" to hide that social icon/link. Fill in to show it.
   social: [
-    { label: "Instagram", url: "" },
-    { label: "X / Twitter", url: "" },
-    { label: "YouTube", url: "" }
+    { label: "Instagram", url: "https://www.instagram.com/sda_track_leadership/" },
   ],
 
   // Main navigation (order = display order)
@@ -143,15 +141,15 @@ window.EVENTS_DATA = [
 window.HIGHLIGHTS_DATA = [
   {
     tag: "Pre-Season",
-    title: "Strength Pre-Season",
-    text: "Our athletes are putting in the work at Strength & Conditioning Camp, building strength, developing confidence, and preparing for the season ahead. We're proud to see our team showing up, pushing forward, and growing stronger together.",
+    title: "Strength Camp",
+    text: "Our athletes are putting in the work at our pre-season Strength Camp, building strength, developing confidence, and preparing for the season ahead. We're proud to see our team showing up, pushing forward, and growing stronger together.",
     image: "images/photo-1.svg",
     imageAlt: "Placeholder photo for a meet recap"
   },
   {
     tag: "Pre-Season",
-    title: "Speed Pre-Season Camp Sign-Ups",
-    text: "Registration is still open for our Speed Pre-Season Camp! This is a great opportunity for athletes to improve their speed, agility, and technique before the season starts. Sign up now to secure your spot and get ready to hit the track running!",
+    title: "Speed Camp Sign-Ups",
+    text: "Registration is still open for our Speed Pre-Season Camp! This is a great opportunity for athletes to improve their speed, agility, and technique before the season starts. Sign up now to secure your spot and get ready to hit the track running! Sign up through the SDA foundation,sdafoundation.com. ",
     image: "images/photo-2.svg",
     imageAlt: "Placeholder photo for an achievement"
   },
