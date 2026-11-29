@@ -142,33 +142,19 @@ window.EVENTS_DATA = [
    ========================================================================== */
 window.HIGHLIGHTS_DATA = [
   {
-    tag: "Meet Recap",
-    title: "Meet Highlight Headline",
-    text: "PLACEHOLDER — Summarize a recent meet: standout performances, personal records, and team results.",
+    tag: "Pre-Season",
+    title: "Strength Pre-Season",
+    text: "Our athletes are putting in the work at Strength & Conditioning Camp, building strength, developing confidence, and preparing for the season ahead. We're proud to see our team showing up, pushing forward, and growing stronger together.",
     image: "images/photo-1.svg",
     imageAlt: "Placeholder photo for a meet recap"
   },
   {
-    tag: "Achievement",
-    title: "Athlete Achievement Headline",
-    text: "PLACEHOLDER — Celebrate a record, a qualification, or a big milestone for an athlete or relay team.",
+    tag: "Pre-Season",
+    title: "Speed Pre-Season Camp Sign-Ups",
+    text: "Registration is still open for our Speed Pre-Season Camp! This is a great opportunity for athletes to improve their speed, agility, and technique before the season starts. Sign up now to secure your spot and get ready to hit the track running!",
     image: "images/photo-2.svg",
     imageAlt: "Placeholder photo for an achievement"
   },
-  {
-    tag: "Team Moment",
-    title: "Team Moment Headline",
-    text: "PLACEHOLDER — Share a moment that shows your team culture: a send-off, a cheer tunnel, a team dinner.",
-    image: "images/photo-3.svg",
-    imageAlt: "Placeholder photo for a team moment"
-  },
-  {
-    tag: "Community",
-    title: "Community Impact Headline",
-    text: "PLACEHOLDER — Tell the story of an outreach project and the difference it made.",
-    image: "images/photo-4.svg",
-    imageAlt: "Placeholder photo for community outreach"
-  }
 ];
 /* ==========================================================================
    LEADERSHIP TEAM  —  one block per person. Copy a block to add someone,
