@@ -36,7 +36,7 @@ window.SITE_DATA = {
   ],
 
   // Scrolling banner words under the hero
-  marquee: ["Leadership", "Community", "Excellence", "Inclusion", "School Spirit", "Beyond the Track"]
+  marquee: ["Integrity", "Community", "Commitment", "Inclusivity", "Unity", "Dedication"]
 };
 /* ==========================================================================
    EVENTS  —  add, remove, or edit events here
