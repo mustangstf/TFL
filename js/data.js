@@ -3,7 +3,6 @@
    ========================================================================== */
 window.SITE_DATA = {
   name: "SDA Track & Field Leadership",
-  tagline: "Building a stronger track community — on the track and far beyond it.",
 
   // >>> REPLACE with your real donation link (GoFundMe, PayPal, school store, etc.)
   donateUrl: "https://sdafoundation.app.neoncrm.com/forms/sda-track-field",
@@ -162,7 +161,7 @@ window.HIGHLIGHTS_DATA = [
           (portrait, roughly 4:5 works best). Leave the placeholder until ready.
    ========================================================================== */
 window.TEAM_DATA = [
-  { name: "Leader Name 01", grade: "Grade 12", role: "Team Captain",
+  { name: "Luca Lamoureux", grade: "Grade 11", role: "Founder",
     bio: "PLACEHOLDER — Write 1–2 sentences about this leader, their events, and what they love about the team.",
     photo: "images/portrait.svg" },
   { name: "Leader Name 02", grade: "Grade 12", role: "Vice Captain",
@@ -174,18 +173,7 @@ window.TEAM_DATA = [
   { name: "Leader Name 04", grade: "Grade 11", role: "Community Outreach Lead",
     bio: "PLACEHOLDER — Write 1–2 sentences about this leader, their events, and what they love about the team.",
     photo: "images/portrait.svg" },
-  { name: "Leader Name 05", grade: "Grade 12", role: "Events Coordinator",
-    bio: "PLACEHOLDER — Write 1–2 sentences about this leader, their events, and what they love about the team.",
-    photo: "images/portrait.svg" },
-  { name: "Leader Name 06", grade: "Grade 12", role: "Team Culture Lead",
-    bio: "PLACEHOLDER — Write 1–2 sentences about this leader, their events, and what they love about the team.",
-    photo: "images/portrait.svg" },
-  { name: "Leader Name 07", grade: "Grade 11", role: "Media & Communications",
-    bio: "PLACEHOLDER — Write 1–2 sentences about this leader, their events, and what they love about the team.",
-    photo: "images/portrait.svg" },
-  { name: "Leader Name 08", grade: "Grade 12", role: "Fundraising Lead",
-    bio: "PLACEHOLDER — Write 1–2 sentences about this leader, their events, and what they love about the team.",
-    photo: "images/portrait.svg" }
+  
 ];
 /* ==========================================================================
    FAQ  —  edit questions and answers here
