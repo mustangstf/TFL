@@ -163,12 +163,19 @@
   }
 
   function profileCard(m) {
+    var facts = "";
+    if (m.event || m.snack) {
+      facts = '<dl class="profile-facts">' +
+        "<div><dt>Event</dt><dd>" + esc(m.event || "—") + "</dd></div>" +
+        "<div><dt>Meet day snack</dt><dd>" + esc(m.snack || "—") + "</dd></div>" +
+      "</dl>";
+    }
+    var bio = m.bio ? "<p class=\"profile-bio\">" + esc(m.bio) + "</p>" : "";
     return (
       '<article class="profile reveal">' +
         '<div class="profile-photo">' + img(m.photo, "Portrait of " + m.name) + "</div>" +
         '<p class="profile-meta"><span>' + esc(m.role) + "</span><span>" + esc(m.grade) + "</span></p>" +
-        '<h3 class="profile-name">' + esc(m.name) + "</h3>" +
-        "<p>" + esc(m.bio) + "</p>" +
+        '<h3 class="profile-name">' + esc(m.name) + "</h3>" + facts + bio +
       "</article>"
     );
   }
@@ -249,8 +256,34 @@
     fill("team-grid", (window.TEAM_DATA || []).map(profileCard).join(""));
   }
 
+  function slug(s) { return String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); }
+
   function renderFaq() {
-    fill("faq-list", (window.FAQ_DATA || []).map(faqItem).join(""));
+    var items = window.FAQ_DATA || [];
+    var cats = window.FAQ_CATEGORIES || [];
+    // any category used in the data but missing from FAQ_CATEGORIES still shows up
+    items.forEach(function (f) { if (f.category && cats.indexOf(f.category) === -1) cats.push(f.category); });
+
+    var groups = cats.filter(function (c) {
+      return items.some(function (f) { return f.category === c; });
+    });
+    var uncategorized = items.filter(function (f) { return !f.category; });
+
+    var html = groups.map(function (c) {
+      var id = "faq-" + slug(c);
+      return '<section class="faq-group" id="' + id + '" aria-labelledby="' + id + '-title">' +
+        '<h3 class="faq-group-title" id="' + id + '-title">' + esc(c) + "</h3>" +
+        items.filter(function (f) { return f.category === c; }).map(faqItem).join("") +
+        "</section>";
+    }).join("");
+    if (uncategorized.length) {
+      html += '<section class="faq-group"><h3 class="faq-group-title">More</h3>' + uncategorized.map(faqItem).join("") + "</section>";
+    }
+    fill("faq-list", html);
+
+    fill("faq-nav", groups.map(function (c) {
+      return '<a href="#faq-' + slug(c) + '">' + esc(c) + "</a>";
+    }).join(""));
   }
 
   function renderSupport() {

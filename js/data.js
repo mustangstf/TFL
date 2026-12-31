@@ -1,18 +1,21 @@
-/* ==========================================================================
-   SITE SETTINGS  —  edit this file to change global info
-   ========================================================================== */
+//* ==========================================================================
+  
+ 
 window.SITE_DATA = {
   name: "SDA Track & Field Leadership",
+  tagline: "Building a stronger track community — on the track and far beyond it.",
 
   // >>> REPLACE with your real donation link (GoFundMe, PayPal, school store, etc.)
-  donateUrl: "https://sdafoundation.app.neoncrm.com/forms/sda-track-field",
+  donateUrl: "https://example.com/replace-with-your-donation-link",
 
   // >>> REPLACE with your team's contact email
-  contactEmail: "sdatrackleadership@gmail.com",
+  contactEmail: "leadership@example.com",
 
   // Leave a URL as "" to hide that social icon/link. Fill in to show it.
   social: [
-    { label: "Instagram", url: "https://www.instagram.com/sda_track_leadership/" },
+    { label: "Instagram", url: "" },
+    { label: "X / Twitter", url: "" },
+    { label: "YouTube", url: "" }
   ],
 
   // Main navigation (order = display order)
@@ -33,7 +36,7 @@ window.SITE_DATA = {
   ],
 
   // Scrolling banner words under the hero
-  marquee: ["Integrity", "Community", "Commitment", "Inclusivity", "Unity", "Dedication"]
+  marquee: ["Leadership", "Community", "Excellence", "Inclusion", "School Spirit", "Beyond the Track"]
 };
 /* ==========================================================================
    EVENTS  —  add, remove, or edit events here
@@ -139,95 +142,169 @@ window.EVENTS_DATA = [
    ========================================================================== */
 window.HIGHLIGHTS_DATA = [
   {
-    tag: "Pre-Season",
-    title: "Strength Camp",
-    text: "Our athletes are putting in the work at our pre-season Strength Camp, building strength, developing confidence, and preparing for the season ahead. We're proud to see our team showing up, pushing forward, and growing stronger together.",
+    tag: "Meet Recap",
+    title: "Meet Highlight Headline",
+    text: "PLACEHOLDER — Summarize a recent meet: standout performances, personal records, and team results.",
     image: "images/photo-1.svg",
     imageAlt: "Placeholder photo for a meet recap"
   },
   {
-    tag: "Pre-Season",
-    title: "Speed Camp Sign-Ups",
-    text: "Registration is still open for our Speed Pre-Season Camp! This is a great opportunity for athletes to improve their speed, agility, and technique before the season starts. Sign up now to secure your spot and get ready to hit the track running! Sign up through the SDA foundation,sdafoundation.com. ",
+    tag: "Achievement",
+    title: "Athlete Achievement Headline",
+    text: "PLACEHOLDER — Celebrate a record, a qualification, or a big milestone for an athlete or relay team.",
     image: "images/photo-2.svg",
     imageAlt: "Placeholder photo for an achievement"
   },
+  {
+    tag: "Team Moment",
+    title: "Team Moment Headline",
+    text: "PLACEHOLDER — Share a moment that shows your team culture: a send-off, a cheer tunnel, a team dinner.",
+    image: "images/photo-3.svg",
+    imageAlt: "Placeholder photo for a team moment"
+  },
+  {
+    tag: "Community",
+    title: "Community Impact Headline",
+    text: "PLACEHOLDER — Tell the story of an outreach project and the difference it made.",
+    image: "images/photo-4.svg",
+    imageAlt: "Placeholder photo for community outreach"
+  }
 ];
 /* ==========================================================================
    LEADERSHIP TEAM  —  one block per person. Copy a block to add someone,
    delete a block to remove someone. The grid updates automatically.
    --------------------------------------------------------------------------
+   event: the event(s) this leader runs/throws/jumps, e.g. "400m & 4x400 Relay"
+   snack: their favorite meet day snack
    photo: path to the person's photo, e.g. "images/team/jordan.jpg"
           (portrait, roughly 4:5 works best). Leave the placeholder until ready.
    ========================================================================== */
 window.TEAM_DATA = [
-  { name: "Luca Lamoureux", grade: "Grade 11", role: "Founder",
-    bio: "PLACEHOLDER — Write 1–2 sentences about this leader, their events, and what they love about the team.",
-    photo: "images/portrait.svg" },
+  { name: "Leader Name 01", grade: "Grade 12", role: "Team Captain",
+    event: "Add event", snack: "Add snack", photo: "images/portrait.svg" },
   { name: "Leader Name 02", grade: "Grade 12", role: "Vice Captain",
-    bio: "PLACEHOLDER — Write 1–2 sentences about this leader, their events, and what they love about the team.",
-    photo: "images/portrait.svg" },
+    event: "Add event", snack: "Add snack", photo: "images/portrait.svg" },
   { name: "Leader Name 03", grade: "Grade 12", role: "Athlete Support Lead",
-    bio: "PLACEHOLDER — Write 1–2 sentences about this leader, their events, and what they love about the team.",
-    photo: "images/portrait.svg" },
+    event: "Add event", snack: "Add snack", photo: "images/portrait.svg" },
   { name: "Leader Name 04", grade: "Grade 11", role: "Community Outreach Lead",
-    bio: "PLACEHOLDER — Write 1–2 sentences about this leader, their events, and what they love about the team.",
-    photo: "images/portrait.svg" },
-  
+    event: "Add event", snack: "Add snack", photo: "images/portrait.svg" },
+  { name: "Leader Name 05", grade: "Grade 12", role: "Events Coordinator",
+    event: "Add event", snack: "Add snack", photo: "images/portrait.svg" },
+  { name: "Leader Name 06", grade: "Grade 12", role: "Team Culture Lead",
+    event: "Add event", snack: "Add snack", photo: "images/portrait.svg" },
+  { name: "Leader Name 07", grade: "Grade 11", role: "Media & Communications",
+    event: "Add event", snack: "Add snack", photo: "images/portrait.svg" },
+  { name: "Leader Name 08", grade: "Grade 12", role: "Fundraising Lead",
+    event: "Add event", snack: "Add snack", photo: "images/portrait.svg" }
 ];
 /* ==========================================================================
    FAQ  —  edit questions and answers here
-   confirm: true  → shows a "Team to confirm" label. Set to false once verified.
+   category: one of "Meet Day: Athletes", "Meet Day: Parents", "Leadership"
+             (sections appear in the order listed in FAQ_CATEGORIES below)
+   confirm:  true  → shows a "Team to confirm" label. Set to false once verified.
    ========================================================================== */
+window.FAQ_CATEGORIES = ["Meet Day: Athletes", "Meet Day: Parents", "Leadership"];
+
 window.FAQ_DATA = [
+  /* ---------- MEET DAY: ATHLETES ---------- */
   {
-    q: "What is SDA Track & Field Leadership?",
-    a: "We are a team of upperclassmen united by a passion for track and field and a desire to build a stronger team community. We support athletes, build confidence and culture, and lead community outreach.",
-    confirm: false
-  },
-  {
-    q: "Who can join the leadership team?",
-    a: "Upperclassmen who care about the team and want to serve it. Eligibility details (grade levels, GPA or attendance requirements, coach approval) still need to be added.",
-    confirm: true
-  },
-  {
-    q: "How do I apply to join?",
-    a: "Application steps, deadlines, and the form link will be listed here. Until then, reach out using the contact section below.",
-    confirm: true
-  },
-  {
-    q: "What do leadership members do?",
-    a: "Leadership members welcome new athletes, organize team events, cheer at meets, help with outreach projects, and act as role models for the whole program. Specific duties for each role should be confirmed by the team.",
-    confirm: true
-  },
-  {
-    q: "Do I need to be a varsity athlete?",
-    a: "Requirements should be confirmed by the team and coaching staff. Our goal is a track community that is welcoming to athletes of every level and event group.",
-    confirm: true
-  },
-  {
+    category: "Meet Day: Athletes",
     q: "How do track meets work?",
     a: "At a meet, athletes from several schools compete in running events (sprints, distance, relays, hurdles) and field events (jumps and throws). Athletes are scheduled into events, and results are scored for individuals and the team. Your coaches will tell you your events and call times.",
     confirm: false
   },
   {
+    category: "Meet Day: Athletes",
     q: "What should I bring to a meet?",
     a: "Typical items: team uniform, spikes and training shoes, water bottle, healthy snacks, warm layers or rain gear, a towel, and a folding chair or blanket. Check with your coaches for anything specific to your events.",
     confirm: true
   },
   {
+    category: "Meet Day: Athletes",
+    q: "What should I eat on meet day?",
+    a: "Most athletes stick to foods they already know sit well: a light meal a few hours before, then easy snacks like fruit, pretzels, or a granola bar between events. Avoid trying anything new on meet day. Ask your coaches for team guidance.",
+    confirm: true
+  },
+  {
+    category: "Meet Day: Athletes",
+    q: "When do I need to arrive, and who do I check in with?",
+    a: "Arrival times and check-in details are set by the coaching staff for each meet. They will share a call time and where the team sets up.",
+    confirm: true
+  },
+  {
+    category: "Meet Day: Athletes",
     q: "How do I find meet schedules and locations?",
     a: "See the Events page for what has been announced. Official dates, times, and locations are confirmed by the coaching staff and athletic department, so always check with them as well.",
     confirm: true
   },
   {
-    q: "How can I get involved in team activities?",
-    a: "Come to team events, volunteer for outreach days, cheer at meets, and talk to any member of the leadership team. Everyone is welcome.",
+    category: "Meet Day: Athletes",
+    q: "Do I need to be a varsity athlete?",
+    a: "Requirements should be confirmed by the team and coaching staff. Our goal is a track community that is welcoming to athletes of every level and event group.",
+    confirm: true
+  },
+
+  /* ---------- MEET DAY: PARENTS ---------- */
+  {
+    category: "Meet Day: Parents",
+    q: "What can families expect on meet day?",
+    a: "Meets are long days with many events running at once, so your athlete may have gaps between races. Details such as start times, where to watch, and spectator rules will be shared by the coaching staff for each meet.",
+    confirm: true
+  },
+  {
+    category: "Meet Day: Parents",
+    q: "What should families bring?",
+    a: "Popular items: a folding chair or blanket, sunscreen or rain gear, water, snacks, and a charged phone for photos. Some venues have rules about tents, coolers, or bags, so check the meet information first.",
+    confirm: true
+  },
+  {
+    category: "Meet Day: Parents",
+    q: "Is there admission, parking, or a spectator fee?",
+    a: "This varies by host school and venue. Details for each meet should be listed on the Events page or shared by the coaching staff.",
+    confirm: true
+  },
+  {
+    category: "Meet Day: Parents",
+    q: "Where can I find meet schedules and results?",
+    a: "Check the Events page for announced meets. Official schedules and locations come from the coaching staff and athletic department.",
+    confirm: true
+  },
+  {
+    category: "Meet Day: Parents",
+    q: "How can families support the team?",
+    a: "Come cheer, volunteer at meets, help with team snacks, or donate. Visit the Donate & Support page to see every way to help.",
+    confirm: false
+  },
+
+  /* ---------- LEADERSHIP ---------- */
+  {
+    category: "Leadership",
+    q: "What is SDA Track & Field Leadership?",
+    a: "We are a team of upperclassmen united by a passion for track and field and a desire to build a stronger team community. We support athletes, build confidence and culture, and lead community outreach.",
     confirm: false
   },
   {
-    q: "How can I support the program?",
-    a: "You can donate, volunteer, partner with us, or simply share our mission. Visit the Donate & Support page to see every way to help.",
+    category: "Leadership",
+    q: "Who can join the leadership team?",
+    a: "Upperclassmen who care about the team and want to serve it. Eligibility details (grade levels, GPA or attendance requirements, coach approval) still need to be added.",
+    confirm: true
+  },
+  {
+    category: "Leadership",
+    q: "How do I apply to join?",
+    a: "Application steps, deadlines, and the form link will be listed here. Until then, reach out using the contact section below.",
+    confirm: true
+  },
+  {
+    category: "Leadership",
+    q: "What do leadership members do?",
+    a: "Leadership members welcome new athletes, organize team events, cheer at meets, help with outreach projects, and act as role models for the whole program. Specific duties for each role should be confirmed by the team.",
+    confirm: true
+  },
+  {
+    category: "Leadership",
+    q: "How can I get involved in team activities?",
+    a: "Come to team events, volunteer for outreach days, cheer at meets, and talk to any member of the leadership team. Everyone is welcome.",
     confirm: false
   }
 ];

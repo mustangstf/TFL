@@ -275,7 +275,11 @@ ul { padding: 0; list-style: none; }
 .profile-meta { display: flex; justify-content: space-between; gap: 10px; font-size: 0.6875rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--pink); margin-bottom: 6px; }
 .section--white .profile-meta { color: var(--navy); }
 .profile-name { font-family: var(--font-display); font-weight: 400; text-transform: uppercase; font-size: 1.9rem; line-height: 1.05; margin-bottom: 8px; }
-.profile p:last-child { font-size: 0.95rem; color: var(--muted); }
+.profile-bio { font-size: 0.95rem; color: var(--muted); margin-top: 10px; }
+.profile-facts { display: grid; gap: 8px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
+.profile-facts div { display: grid; gap: 1px; }
+.profile-facts dt { font-size: 0.6875rem; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: var(--pink); }
+.profile-facts dd { font-size: 0.98rem; color: var(--white); }
 
 /* ---------- Donate ---------- */
 .donate-intro { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(32px, 6vw, 96px); align-items: end; }
@@ -294,6 +298,18 @@ ul { padding: 0; list-style: none; }
 /* ---------- FAQ ---------- */
 .faq-layout { display: grid; grid-template-columns: 1fr 1.7fr; gap: clamp(32px, 6vw, 96px); align-items: start; }
 .faq-aside { position: sticky; top: calc(var(--header-h) + 32px); }
+.faq-nav { display: grid; gap: 10px; margin-top: 28px; }
+.faq-nav a {
+  text-decoration: none; font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  padding: 14px 16px; border: 2px solid var(--line); transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+.faq-nav a:hover { background: var(--pink); border-color: var(--pink); color: var(--navy); }
+.faq-group { scroll-margin-top: calc(var(--header-h) + 24px); }
+.faq-group + .faq-group { margin-top: clamp(40px, 6vw, 72px); }
+.faq-group-title {
+  font-family: var(--font-display); font-weight: 400; text-transform: uppercase;
+  font-size: clamp(1.8rem, 3.2vw, 2.6rem); line-height: 1; margin-bottom: 18px; color: var(--pink);
+}
 .faq-item { border-bottom: 1px solid var(--line); }
 .faq-item:first-child { border-top: 1px solid var(--line); }
 .faq-item summary {
